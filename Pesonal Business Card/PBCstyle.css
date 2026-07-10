@@ -1,0 +1,35 @@
+body{
+    margin: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+     'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.LNG_human{
+    width: 166.575px;
+    height: 160px;
+    margin-right: 30px;
+}
+.card{
+    width: 550px;
+    margin: 10% auto;
+    padding: 20px 45px;
+    display: flex;
+    text-align: center;
+
+    color: black;
+    background-color: darksalmon;
+    border-bottom: 30px solid tan;
+
+    font-weight: bolder;
+    font-size: 15px;
+}
+.c-info{
+    padding: 15px;
+}
+.namehead{
+        padding: 5px;
+        box-shadow: 5px 6px 8px 4px rgba(0, 0, 0, 0.3);
+        transition: 0.3s ease;
+}
+.namehead:hover{
+    color: #40916c;
+}
